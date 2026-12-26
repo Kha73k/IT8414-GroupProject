@@ -152,8 +152,8 @@ commented line in the same cell picks a window by subject and activity instead.
 | The improved model | `build_cnn_lstm` in §6.1, or `CONFIG` | That cell, the §6.2 training cell, then the §6.3 curves cell |
 | Anything in §8: per-class metrics, the confusion matrix on another split | The §8 cell concerned | First, once: §8's first code cell (it collects the two trained models), then the cell defining `evaluate`. Then the edited cell |
 
-§8 uses the models currently in memory, so after a retrain it shows the
-retrained model.
+§8 uses the models in memory. After a retrain, run §8's first code cell again, or it
+still shows the old model.
 
 Two §8 calls that are one argument away from what the notebook already does:
 
