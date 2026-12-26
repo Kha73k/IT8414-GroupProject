@@ -1,15 +1,14 @@
 # IT8414 Group Project — pinned environment
 #
-# PyTorch is CPU-only by design: the live demonstration runs on a campus
-# machine with no guaranteed GPU, and identical code must run on both the
-# development machines and the demo machine. Training is fast enough on CPU
-# (~0.7 s/epoch) that a GPU build would add install weight and a CUDA version
-# mismatch risk for no benefit.
+# Keras on TensorFlow, the library used in the course labs. On Windows the
+# standard tensorflow package runs on the CPU, which is what the campus
+# demonstration machine needs; the models are small (~0.5 s per epoch on CPU).
 #
 # Install with:
-#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+#   pip install -r requirements.txt
 
-torch==2.14.0+cpu
+tensorflow==2.21.0
+keras==3.15.1
 
 numpy==2.5.3
 pandas==3.0.6
