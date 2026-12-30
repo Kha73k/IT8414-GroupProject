@@ -167,7 +167,7 @@ models exactly on the same machine.
 
 ## Submission
 
-The brief asks for a ZIP named `IT8414_Group[NN]_[ShortProjectTitle].zip` plus
+The brief asks for a ZIP named `IT8414_Group02_HumanActivityRecognition.zip` plus
 the GitHub link. From this repository, include the notebook, its HTML export,
 `figures/`, `scripts/`, `DATA.md`, `README.md` and `requirements.txt`. Leave out
 `.venv/` and `data/` (`DATA.md` and `get_data.py` reproduce the dataset).
