@@ -33,7 +33,6 @@ Every code cell names its author in its first line.
 | `scripts/get_data.py` | Downloads the dataset, verifies its SHA-256, extracts it |
 | `DATA.md` | Dataset source, licence, split rationale, known limitations |
 | `requirements.txt` | Pinned library versions |
-| `CLAUDE.md` | Working notes and conventions used while building the project |
 | `data/` | The dataset (created by `get_data.py`; not in git) |
 | `models/` | Trained models, `.keras` files (created by the notebook; not in git) |
 
